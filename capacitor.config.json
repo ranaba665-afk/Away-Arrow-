@@ -1,0 +1,6 @@
+{
+  "appId": "com.awayarrows.game",
+  "appName": "Away Arrows",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
